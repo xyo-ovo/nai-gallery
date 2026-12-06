@@ -106,3 +106,4 @@ npx wrangler d1 execute nai-gallery --remote --command="UPDATE users SET role='a
 ## 隐私
 
 [PRIVACY.md](PRIVACY.md)
+1
