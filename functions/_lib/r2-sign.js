@@ -28,8 +28,8 @@ export async function createR2SignedPutUrl(env, objectKey, ttlSeconds, contentTy
 async function createR2SignedUrl(env, method, objectKey, ttlSeconds, contentType = "") {
   const now = new Date();
   const service = "s3";
-  const region = "auto";
-  const host = `${env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com`;
+  const region = "us-east-005";
+  const host = "s3.us-east-005.backblazeb2.com";
   const bucket = env.R2_BUCKET_NAME;
   const credentialScope = `${dateStamp(now)}/${region}/${service}/aws4_request`;
   const credential = `${env.R2_ACCESS_KEY_ID}/${credentialScope}`;
